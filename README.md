@@ -38,22 +38,22 @@ Total: **652,422** lines of code across **3517** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 120,287 · **Forks**: 10,466 · **Open issues**: 2,566 · **Contributors**: 408
+- **Stars**: 120,518 · **Forks**: 10,482 · **Open issues**: 2,568 · **Contributors**: 407
 
 ## Totals (cumulative)
 
-- **Releases**: 427 · **Merged PRs**: 2573 · **Open PRs**: 53 · **Closed issues**: 2504 · **Open issues**: 62 · **Commits**: 5036
+- **Releases**: 427 · **Merged PRs**: 2572 · **Open PRs**: 62 · **Closed issues**: 2504 · **Open issues**: 64 · **Commits**: 5036
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 49 | 991 | 39 | 202 | 45 | 1258 |
-| last60d | 2026-09-29 | 77 | 1646 | 44 | 374 | 47 | 2240 |
-| 90d | 2026-08-30 | 100 | 1885 | 44 | 515 | 49 | 2488 |
-| last180d | 2026-06-01 | 100 | 2161 | 51 | 976 | 62 | 2910 |
-| 360d | 2025-12-03 | 100 | 2490 | 53 | 2435 | 62 | 4241 |
-| last720d | 2024-12-08 | 100 | 2543 | 53 | 2504 | 62 | 5036 |
+| 30d | 2026-10-30 | 47 | 973 | 47 | 201 | 47 | 1067 |
+| last60d | 2026-09-30 | 77 | 1632 | 52 | 371 | 49 | 1782 |
+| 90d | 2026-08-31 | 100 | 1873 | 53 | 511 | 51 | 2431 |
+| last180d | 2026-06-02 | 100 | 2158 | 60 | 968 | 64 | 2877 |
+| 360d | 2025-12-04 | 100 | 2487 | 62 | 2434 | 64 | 4145 |
+| last720d | 2024-12-09 | 100 | 2542 | 62 | 2504 | 64 | 5036 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for claude-mem lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:02:33Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:52:18Z._
