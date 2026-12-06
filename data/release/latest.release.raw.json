@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 85025362,
       "digest": "sha256:f22f1294713810cb6c0d2789e65d4068238d96dd20e03b9d75eb0780c06cae16",
-      "download_count": 27,
+      "download_count": 86,
       "created_at": "2026-12-04T19:40:36Z",
       "updated_at": "2026-12-04T19:40:39Z",
       "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.2.4/Claude-Mem-Messages.zip"
@@ -78,14 +78,14 @@
   "body": "## Onboarding\n\n- Restore the pre-November 29 onboarding screens and Cloud Sync checkout presentation, while keeping the new My Work viewer, existing card-free trial terms, and later setup recovery fixes.\n- Preserve browser URL validation and the Windows shell-injection fix.",
   "reactions": {
     "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/469625263/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 1,
+    "rocket": 2,
     "eyes": 0
   }
 }
