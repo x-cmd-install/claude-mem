@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/473262500",
-  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/473262500/assets",
-  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/473262500/assets{?name,label}",
-  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.3.0",
-  "id": 473262500,
+  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/474175432",
+  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/474175432/assets",
+  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/474175432/assets{?name,label}",
+  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.3.1",
+  "id": 474175432,
   "author": {
     "login": "thedotmack",
     "id": 683968,
@@ -25,23 +25,23 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPng1J84cNWmk",
-  "tag_name": "v17.3.0",
+  "node_id": "RE_kwDOPng1J84cQ1fI",
+  "tag_name": "v17.3.1",
   "target_commitish": "main",
-  "name": "v17.3.0",
+  "name": "v17.3.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-08T05:07:40Z",
-  "updated_at": "2026-12-08T05:11:40Z",
-  "published_at": "2026-12-08T05:07:48Z",
+  "created_at": "2026-12-08T18:41:43Z",
+  "updated_at": "2026-12-08T18:45:52Z",
+  "published_at": "2026-12-08T18:41:56Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/848854275",
-      "id": 848854275,
-      "node_id": "RA_kwDOPng1J84ymH0D",
+      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/851796755",
+      "id": 851796755,
+      "node_id": "RA_kwDOPng1J84yxWMT",
       "name": "Claude-Mem-Messages.zip",
-      "label": "Claude-Mem Messages (b6c2e7692b8047c7b4f4d5749c5cc7ee20a6a7a1)",
+      "label": "Claude-Mem Messages (54820d4e28f8c772c826aebec3ce06efa500f337)",
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -65,16 +65,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 85026477,
-      "digest": "sha256:a855a1e452798bd35a0df0b79486e6154a11834af0b671daba8a8c266637b4d3",
-      "download_count": 23,
-      "created_at": "2026-12-08T05:11:37Z",
-      "updated_at": "2026-12-08T05:11:40Z",
-      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.3.0/Claude-Mem-Messages.zip"
+      "size": 85026641,
+      "digest": "sha256:82e9de860e90e6764e696f0ece011ecb8f4a2f8e909246905336c5e967ec82cc",
+      "download_count": 46,
+      "created_at": "2026-12-08T18:45:46Z",
+      "updated_at": "2026-12-08T18:45:52Z",
+      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.3.1/Claude-Mem-Messages.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.3.0",
-  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.3.0",
-  "body": "## Critical fix\n\n- **Windows installer sign-in and checkout links open in the browser again** (#6914, thanks @ajsai47). Since 17.1.1 the NPX installer opened links on Windows with `explorer.exe <url>`, which opens a bare URL but silently does nothing for a URL with a query string. Every sign-in (`/login?next=...`) and checkout link has one, so Windows installer sign-ins fell from 48% completed to 14%. Windows now opens links with `rundll32 url.dll,FileProtocolHandler <url>`, which delivers the full URL, query string included. TeamBrain join and sync setup use the same opener. Only `http:` and `https:` URLs are opened, each passed as a single argument with no shell.\n\n## Also in this release\n\n### Features\n\n- Settings page organized by task, with plain descriptions, search and presets (#6822); observer token usage and estimated cost in settings (#6821); search all saved memory from the Memory page (#6827) (@ojungo69).\n- Observers can opt into paid Claude subscription usage (#6775, @stanislavromanov).\n- Observer multi-scope cooldowns, an opt-in OpenAI-compatible failover pool and read-only gap diagnostics (#6794); named OpenAI-compatible endpoint profiles (#6896); opt-in OpenRouter observation batching (#6810); all built-in providers in the server's custom provider helpers (#6889) (@maxmad64bis).\n- The worker drains live observer work before a restart and records anything lost (#6780); search exposes privacy-safe tool error qualification (#6897) (@maxmad64bis).\n\n### Fixes\n\n- OpenRouter: one temperature retry path, reasoning-tag stripping and batching tip (#6895); OpenCode names the arguments the host silently drops from claude-mem calls (#6779) (@maxmad64bis).\n- Haiku 5.5 observer calls no longer think when thinking is disabled (#6820, @ojungo69); direct MiniMax M4 requests use a supported effort (#6802, @octo-patch).\n- Search keeps chronological text order across files (#6891); Kiro keeps claude-mem's own memory tool results out of observations (#6894) (@xinxuxin).\n- Smart read retains wrapped function initializers (@Afloat16).\n- Tests: environment-sensitive tests are hermetic (#6817, @maxmad64bis).\n\nThanks to every contributor in this release.\n",
-  "mentions_count": 7
+  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.3.1",
+  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.3.1",
+  "body": "## Critical fixes\n\n- **The observer works behind a TLS-intercepting proxy** (#6928, thanks @nanami7777777; reported in #6927). The observer copied the proxy variables from Claude Code settings but dropped `NODE_EXTRA_CA_CERTS`, so every observer request through a corporate proxy failed certificate verification and nothing was saved. The CA bundle now travels with the other proxy settings (#6934 adds a test that locks this in).\n- **Installs still pinned to an old Sonnet model capture again** (#6936; reported by @DCSdevelop in #6927). `claude-sonnet-4-5` and then `claude-sonnet-4-6` were the shipped observer model before Haiku, and settings load wrote the default to disk, so long-time installs still carry them. The API now rejects both IDs, so every observer call failed with `model_unavailable`. A settings migration moves exactly those two shipped IDs to the `sonnet` alias, which keeps the install on the Sonnet tier. Gateway installs are left alone, as with the earlier Haiku migration.\n\n## Also in this release\n\n### Fixes\n\n- Smart search reports file paths from the workspace, so `smart_outline` and `smart_unfold` can open files from a search narrowed by `path` (#6905, @xinxuxin).\n- Smart read: keep preprocessor lines and private fields out of `smart_unfold` (#6900, @ryrenz); disambiguate overloaded C++ definition bodies (#6911) and Python property accessor bodies (#6910) (@Afloat16).\n- Search: rank file matches across pages before metadata pagination (#6916, @GGGODLIN); order shallow context across mixed epoch units (#6912, @Afloat16).\n- Hooks: strip private tags from the PostToolUse log (#6902, @nanami7777777); the hook spool drops a stale `session_end` for a session that never started (#6907, @goul4rt).\n- OpenAI-compatible profiles: mask profile settings on the settings GET and bind session keys to their destination (#6904, @maxmad64bis).\n- Observer gaps summary counts only matching rows (#6903, @xinxuxin); transcripts no longer latch the blank chunk fallback on skipped records (#6918, @GGGODLIN); a saved corpus is kept on duplicate create (#6925, @ZedingZhang).\n- The monthly Cloud Sync trial no longer depends on pairing (#6913).\n\n### Features\n\n- Explicit, budget-bounded observer coverage recovery command and loopback API (#6795, @maxmad64bis).\n- `CLAUDE_MEM_HOOKS_MODULE_DISABLED=true` turns off the Claude Code hooks module, for Team and Enterprise accounts that see \"hook was skipped\" lines (#6932, @abat-kek).\n- Inference.net (#6917, @atbe) and Atlara (#6929, @sachinkrgarg) presets for the OpenAI-compatible provider.\n\n### Docs and tests\n\n- Dify workflow for Claude-Mem handoffs (#6935, @priy-anshugupta); the private-tags promise is scoped to automatic capture (#6909, @Ethereal49).\n- CI guards every shipped source root against a direct `typescript` import (#6923) and scans every tsconfig for a removed `moduleResolution` (#6922) (@DeryFerd); Windows temp-file cleanup retries in the storage and project merge tests (#6930, #6931, @Lupin133).\n\nThanks to every contributor in this release.\n",
+  "mentions_count": 16
 }
