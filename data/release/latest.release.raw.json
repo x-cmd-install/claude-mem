@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/474175432",
-  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/474175432/assets",
-  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/474175432/assets{?name,label}",
-  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.3.1",
-  "id": 474175432,
+  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/475714189",
+  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/475714189/assets",
+  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/475714189/assets{?name,label}",
+  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.3.2",
+  "id": 475714189,
   "author": {
     "login": "thedotmack",
     "id": 683968,
@@ -25,23 +25,23 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPng1J84cQ1fI",
-  "tag_name": "v17.3.1",
+  "node_id": "RE_kwDOPng1J84cWtKN",
+  "tag_name": "v17.3.2",
   "target_commitish": "main",
-  "name": "v17.3.1",
+  "name": "v17.3.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-08T18:41:43Z",
-  "updated_at": "2026-12-08T18:45:52Z",
-  "published_at": "2026-12-08T18:41:56Z",
+  "created_at": "2026-12-09T19:32:02Z",
+  "updated_at": "2026-12-09T19:35:57Z",
+  "published_at": "2026-12-09T19:32:09Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/851796755",
-      "id": 851796755,
-      "node_id": "RA_kwDOPng1J84yxWMT",
+      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/856927460",
+      "id": 856927460,
+      "node_id": "RA_kwDOPng1J84zE6zk",
       "name": "Claude-Mem-Messages.zip",
-      "label": "Claude-Mem Messages (54820d4e28f8c772c826aebec3ce06efa500f337)",
+      "label": "Claude-Mem Messages (295342a854682d578725d1bc194806bc877fac34)",
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -65,16 +65,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 85026641,
-      "digest": "sha256:82e9de860e90e6764e696f0ece011ecb8f4a2f8e909246905336c5e967ec82cc",
-      "download_count": 46,
-      "created_at": "2026-12-08T18:45:46Z",
-      "updated_at": "2026-12-08T18:45:52Z",
-      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.3.1/Claude-Mem-Messages.zip"
+      "size": 85026640,
+      "digest": "sha256:473d6170b0dbc6dd7fdd15931b751b1498805783a0a4da2681551f20135471a3",
+      "download_count": 63,
+      "created_at": "2026-12-09T19:35:54Z",
+      "updated_at": "2026-12-09T19:35:57Z",
+      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.3.2/Claude-Mem-Messages.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.3.1",
-  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.3.1",
-  "body": "## Critical fixes\n\n- **The observer works behind a TLS-intercepting proxy** (#6928, thanks @nanami7777777; reported in #6927). The observer copied the proxy variables from Claude Code settings but dropped `NODE_EXTRA_CA_CERTS`, so every observer request through a corporate proxy failed certificate verification and nothing was saved. The CA bundle now travels with the other proxy settings (#6934 adds a test that locks this in).\n- **Installs still pinned to an old Sonnet model capture again** (#6936; reported by @DCSdevelop in #6927). `claude-sonnet-4-5` and then `claude-sonnet-4-6` were the shipped observer model before Haiku, and settings load wrote the default to disk, so long-time installs still carry them. The API now rejects both IDs, so every observer call failed with `model_unavailable`. A settings migration moves exactly those two shipped IDs to the `sonnet` alias, which keeps the install on the Sonnet tier. Gateway installs are left alone, as with the earlier Haiku migration.\n\n## Also in this release\n\n### Fixes\n\n- Smart search reports file paths from the workspace, so `smart_outline` and `smart_unfold` can open files from a search narrowed by `path` (#6905, @xinxuxin).\n- Smart read: keep preprocessor lines and private fields out of `smart_unfold` (#6900, @ryrenz); disambiguate overloaded C++ definition bodies (#6911) and Python property accessor bodies (#6910) (@Afloat16).\n- Search: rank file matches across pages before metadata pagination (#6916, @GGGODLIN); order shallow context across mixed epoch units (#6912, @Afloat16).\n- Hooks: strip private tags from the PostToolUse log (#6902, @nanami7777777); the hook spool drops a stale `session_end` for a session that never started (#6907, @goul4rt).\n- OpenAI-compatible profiles: mask profile settings on the settings GET and bind session keys to their destination (#6904, @maxmad64bis).\n- Observer gaps summary counts only matching rows (#6903, @xinxuxin); transcripts no longer latch the blank chunk fallback on skipped records (#6918, @GGGODLIN); a saved corpus is kept on duplicate create (#6925, @ZedingZhang).\n- The monthly Cloud Sync trial no longer depends on pairing (#6913).\n\n### Features\n\n- Explicit, budget-bounded observer coverage recovery command and loopback API (#6795, @maxmad64bis).\n- `CLAUDE_MEM_HOOKS_MODULE_DISABLED=true` turns off the Claude Code hooks module, for Team and Enterprise accounts that see \"hook was skipped\" lines (#6932, @abat-kek).\n- Inference.net (#6917, @atbe) and Atlara (#6929, @sachinkrgarg) presets for the OpenAI-compatible provider.\n\n### Docs and tests\n\n- Dify workflow for Claude-Mem handoffs (#6935, @priy-anshugupta); the private-tags promise is scoped to automatic capture (#6909, @Ethereal49).\n- CI guards every shipped source root against a direct `typescript` import (#6923) and scans every tsconfig for a removed `moduleResolution` (#6922) (@DeryFerd); Windows temp-file cleanup retries in the storage and project merge tests (#6930, #6931, @Lupin133).\n\nThanks to every contributor in this release.\n",
-  "mentions_count": 16
+  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.3.2",
+  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.3.2",
+  "body": "## Critical fixes\n\n- **Shared My Work refreshes work again for multi-device Cloud Sync users** (#6953, thanks @xixi-box; reported by @ljishen in #6952). When two synced devices wrote different display copy or build story for the same record, the shared ledger marked it as a conflict that nothing could resolve, and then refused every later refresh that touched it, so `save_goals` failed on every device. Copy and story are machine-written, so these heads now resolve automatically and refreshes go through.\n- **Pi and DSH capture again when the data directory is set in `settings.json`** (#6942, thanks @xinxuxin). With `CLAUDE_MEM_DATA_DIR` set in `~/.claude-mem/settings.json`, the Pi and DSH helper read the local API token from the old directory, so a token-protected worker answered 401 and capture stopped. The helper, the request-progress CLI and the `save_goals` and agent-cost-report scripts now find the data directory the same way the worker does.\n- **A full-history export can no longer overwrite your archive with an empty one** (#6951, thanks @Afloat16). When the running worker was older than the CLI, a full-history export accepted the worker's unsupported-format reply, wrote an empty archive over the existing file and reported success. Every export now checks the reply and stops with \"update the worker\" before touching the file.\n\n## Also in this release\n\n### Fixes\n\n- The v79 database upgrade keeps the observation ID counter, so a memory saved after deleting your newest memories and upgrading no longer reuses a deleted memory's ID (#6975, @xinxuxin).\n- Agents now carry out the worker restart a claude-mem outage notice asks for, once per outage, and see the worker-unreachable notice too (#6946).\n- Search: page filter-only and Chroma-off mixed-kind text results as one list (#6906) and return one page of prompts when paging relevance search with an offset (#6937) (@xinxuxin); keep relevance pages stable across candidate windows (#6948, @Afloat16).\n- My Work: retain completed GitHub connector pull requests (#6969), include published products in request activity (#6970), recognize Git global options before product commands (#6971), exclude failed publisher calls from work products (#6972), load request owners for captured deliverables (#6973) and keep goal quote order across year boundaries (#6949) (@Afloat16).\n- Capture keeps tool uses on session-memory source files (#6938); imported worktree prompts stay in their project (#6941); `observer gaps` on the CLI rejects the same arguments as its HTTP route (#6939) (@xinxuxin).\n- OpenCode history import tells v1 from v2 (#6974, @GGGODLIN).\n- Chroma rebuilds stale watermarks when the fact mode changes without an existing collection (#6956, @liuyinchu).\n- Observer recovery context keeps UTF-8 characters whole (#6945, @Afloat16); legacy observer spool entries that are discarded are reported above DEBUG (#6954, @lumpen-mya).\n- Cursor `mcp.json` and the project registry are written atomically (#6958); Codex `config.toml` rewrites keep the rest of the line (#6960); a rule's evidence quote is cut on whole characters (#6965); the protocol payload cap is named in the units it counts (#6964) (@shuhuNB515).\n\n### Features\n\n- `claude-mem work-state recover --from opencode`: an explicit, dry-run-first workflow that restores lost `work_state_write` calls from an OpenCode database, with no inference or network calls (#6887, @maxmad64bis).\n- The Cursor plugin manifest includes the Claude-Mem Cloud OAuth connector (#6940).\n\n### Performance\n\n- Coverage scans no longer load response bodies (#6943), request projections index agent ownership (#6968), and matching image variant encodes are reused (#6944) (@Afloat16).\n\n### Docs and CI\n\n- Hermes One recall verification (#6966, @priy-anshugupta); the hook development guide matches the shared CLI (#6967, @wzxsdf).\n- The postinstall allowlist guard runs in every artifact build workflow (#6955, @DeryFerd).\n\nThanks to every contributor in this release.\n",
+  "mentions_count": 12
 }
