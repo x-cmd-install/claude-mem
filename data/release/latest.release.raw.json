@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 85034352,
       "digest": "sha256:e45fefcf26ab9ae9aeb125114c79437a9c53fe47ccd962538d12c315444bfb71",
-      "download_count": 11,
+      "download_count": 67,
       "created_at": "2026-12-15T20:15:36Z",
       "updated_at": "2026-12-15T20:15:55Z",
       "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.11.0/Claude-Mem-Messages.zip"
