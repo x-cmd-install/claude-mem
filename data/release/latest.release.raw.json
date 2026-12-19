@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/485569481",
-  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/485569481/assets",
-  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/485569481/assets{?name,label}",
-  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.13.0",
-  "id": 485569481,
+  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/488582395",
+  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/488582395/assets",
+  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/488582395/assets{?name,label}",
+  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.14.1",
+  "id": 488582395,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,23 +25,23 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPng1J84c8TPJ",
-  "tag_name": "v17.13.0",
-  "target_commitish": "e632127cada4098f4139e72f54010623988c1ecd",
-  "name": "v17.13.0",
+  "node_id": "RE_kwDOPng1J84dHyz7",
+  "tag_name": "v17.14.1",
+  "target_commitish": "1e9d21e830367601e4ecca8afe9ec936afa16847",
+  "name": "v17.14.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-16T22:52:41Z",
-  "updated_at": "2026-12-16T22:57:13Z",
-  "published_at": "2026-12-16T22:52:45Z",
+  "created_at": "2026-12-18T23:11:26Z",
+  "updated_at": "2026-12-18T23:18:18Z",
+  "published_at": "2026-12-18T23:11:28Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/892869564",
-      "id": 892869564,
-      "node_id": "RA_kwDOPng1J841OBu8",
+      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/903488431",
+      "id": 903488431,
+      "node_id": "RA_kwDOPng1J8412iOv",
       "name": "Claude-Mem-Messages.zip",
-      "label": "Claude-Mem Messages (e632127cada4098f4139e72f54010623988c1ecd)",
+      "label": "Claude-Mem Messages (1e9d21e830367601e4ecca8afe9ec936afa16847)",
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -65,16 +65,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 85034652,
-      "digest": "sha256:4ecb2519fe95312aa924d97caac69497076d1568ab2adae2a8dc58c71137c78a",
-      "download_count": 72,
-      "created_at": "2026-12-16T22:57:10Z",
-      "updated_at": "2026-12-16T22:57:13Z",
-      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.13.0/Claude-Mem-Messages.zip"
+      "size": 85036017,
+      "digest": "sha256:3f98e6e098c32550bf8cba7ea0dc3a847817809e08c271322c7a868376bcd2d1",
+      "download_count": 19,
+      "created_at": "2026-12-18T23:18:14Z",
+      "updated_at": "2026-12-18T23:18:18Z",
+      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.14.1/Claude-Mem-Messages.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.13.0",
-  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.13.0",
-  "body": "## Choose which connected apps go into TeamBrain folders, plus 5 fixes\n\n- **TeamBrain: choose which connected apps are part of the folders you share** (#7328 by @Screddyice). Joining a TeamBrain now opens a **TeamBrain sharing** page in the local viewer that lists your folders and the apps (MCP connections) on your account. You pick which of each the team gets. Every app starts left out: in a shared folder, claude-mem saves nothing a left-out app returns, not even to personal memory. The first time a new app is used in a shared folder, you get one line with a link to the page. `teambrain share` asks the same questions in the terminal and takes `--apps <a,b>|none`; `teambrain status` shows the choice and `teambrain leave` clears it. Members who already share see no change until they save the page or choose apps in the terminal.\n\n## Fixes\n\n- **Windows: `npx claude-mem start` and `hook` work when Bun came from npm** (#7352 by @Aashutosh-Mahajan, refs #3604). npm installs Bun as a `bun.cmd` shim, and Node refuses to start a `.cmd` file directly, so every command that launched Bun died with `spawn EINVAL`. Those launches now go through `cmd.exe` for `.cmd` shims. `bun.exe` and macOS/Linux are unchanged.\n- **The search model download logs each file and keeps a verified file whose download never ends** (#7347 by @LuckVd, fixes #7343 reported by @chris-yyau). A file that arrived complete but never signalled its end is kept when it matches its pinned SHA-256, instead of failing on every retry. The worker logs one `Downloading search model file` line per file, so a stuck download shows in the log.\n\n## Security and safety\n\n- **Plain-http inference: only real private IP addresses count as private** (#7358 by @thedotmack, follows #7313 by @DeryFerd). The plain-http refusal added in 17.12.0 treated names that only start like a private range, such as `192.168.attacker.com` or `10.example.com`, as private, so an API key could still go over plain http to a public host. The 10/8, 172.16/12, 192.168/16, 169.254/16 and 100.64/10 ranges now match only dotted-quad IPv4 addresses. `.local`, single-label names like `ollama`, and the `.internal`, `.lan` and `.home.arpa` suffixes keep working, so LAN, Tailscale and Docker setups over http are unaffected. 17.11.0 allowed plain http to any host, so 17.12.0 was not a regression.\n- **The file tools turn off when the workspace is your home directory** (#7307 by @DeryFerd). `smart_outline`, `smart_unfold` and `smart_search` already refused the filesystem root; with the workspace set to `~`, they could read `~/.ssh` and every other file you own. They now refuse it, including through a link to home. Search, timeline and work state are unaffected.\n- **The file tools check missing files and dangling links before the workspace check** (#7308 by @DeryFerd). A path to a file that does not exist yet, under an in-workspace link that points outside, or a dangling link to an outside path, is now refused.\n\n## Tests\n\nAll by @LeviReisJs, for the Windows test run:\n\n- **The server-mode context test expects the home-shortened rules pointer** (#7357).\n- **The Windsurf hook tests run the installed hooks in PowerShell on Windows** (#7356).\n- **Four SQLite suites retry temp-directory removal on Windows** (#7359).\n\nThanks to everyone who contributed: @Screddyice, @Aashutosh-Mahajan, @LuckVd, @chris-yyau, @DeryFerd and @LeviReisJs.",
-  "mentions_count": 7
+  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.14.1",
+  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.14.1",
+  "body": "## The new conversation archive works on databases from early claude-mem versions\n\n17.14.0 had a bug for people whose database dates back to an early claude-mem version. Such a database still has an unused table with the same name as the new archive.\n\n- **The conversation archive now works on those databases** (#7443 by @thedotmack). In 17.14.0 nothing was archived there, and the log repeated `Optional transcript archive write skipped`. Saved memories, summaries and search were not affected.\n- **Cloud Sync can merge two records of the same session on those databases** (#7443). In 17.14.0 that merge failed with `no such column: session_db_id`.\n- The old table is kept, renamed to `legacy_transcript_events`. New installs never had it.\n\nIf you skipped 17.14.0: it fixes memory for OpenRouter users on the default model. This release includes that too. See the [17.14.0 notes](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.0).",
+  "mentions_count": 1
 }
