@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/488582395",
-  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/488582395/assets",
-  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/488582395/assets{?name,label}",
-  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.14.1",
-  "id": 488582395,
+  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/489652818",
+  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/489652818/assets",
+  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/489652818/assets{?name,label}",
+  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.16.0",
+  "id": 489652818,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,23 +25,23 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPng1J84dHyz7",
-  "tag_name": "v17.14.1",
-  "target_commitish": "1e9d21e830367601e4ecca8afe9ec936afa16847",
-  "name": "v17.14.1",
+  "node_id": "RE_kwDOPng1J84dL4JS",
+  "tag_name": "v17.16.0",
+  "target_commitish": "520e5af09d364b03948ed00d697b1a5be8344191",
+  "name": "v17.16.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-18T23:11:26Z",
-  "updated_at": "2026-12-18T23:18:18Z",
-  "published_at": "2026-12-18T23:11:28Z",
+  "created_at": "2026-12-20T02:52:06Z",
+  "updated_at": "2026-12-20T02:55:30Z",
+  "published_at": "2026-12-20T02:52:08Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/903488431",
-      "id": 903488431,
-      "node_id": "RA_kwDOPng1J8412iOv",
+      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/908767822",
+      "id": 908767822,
+      "node_id": "RA_kwDOPng1J842KrJO",
       "name": "Claude-Mem-Messages.zip",
-      "label": "Claude-Mem Messages (1e9d21e830367601e4ecca8afe9ec936afa16847)",
+      "label": "Claude-Mem Messages (520e5af09d364b03948ed00d697b1a5be8344191)",
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -65,16 +65,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 85036017,
-      "digest": "sha256:3f98e6e098c32550bf8cba7ea0dc3a847817809e08c271322c7a868376bcd2d1",
-      "download_count": 19,
-      "created_at": "2026-12-18T23:18:14Z",
-      "updated_at": "2026-12-18T23:18:18Z",
-      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.14.1/Claude-Mem-Messages.zip"
+      "size": 85037427,
+      "digest": "sha256:d021a77305109b55fe5693399af7157a2cfc4b65a4872017fc5001f1e99965aa",
+      "download_count": 12,
+      "created_at": "2026-12-20T02:55:27Z",
+      "updated_at": "2026-12-20T02:55:30Z",
+      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.16.0/Claude-Mem-Messages.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.14.1",
-  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.14.1",
-  "body": "## The new conversation archive works on databases from early claude-mem versions\n\n17.14.0 had a bug for people whose database dates back to an early claude-mem version. Such a database still has an unused table with the same name as the new archive.\n\n- **The conversation archive now works on those databases** (#7443 by @thedotmack). In 17.14.0 nothing was archived there, and the log repeated `Optional transcript archive write skipped`. Saved memories, summaries and search were not affected.\n- **Cloud Sync can merge two records of the same session on those databases** (#7443). In 17.14.0 that merge failed with `no such column: session_db_id`.\n- The old table is kept, renamed to `legacy_transcript_events`. New installs never had it.\n\nIf you skipped 17.14.0: it fixes memory for OpenRouter users on the default model. This release includes that too. See the [17.14.0 notes](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.0).",
-  "mentions_count": 1
+  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.16.0",
+  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.16.0",
+  "body": "## A Cloud Sync status line at the top of every session\n\n- **Every session now opens with one line about Cloud Sync** (#7516 by @thedotmack), where the free-trial pitch used to be. It shows whether sync is on, how many memories and computers you have, and when this computer last synced.\n  - **On a Cloud Sync trial**, the line shows the days left. Without a saved card it links to https://cmem.ai/add-card, where you can add one for $0 today.\n  - **When sync is behind or stuck**, the line says how many records are waiting to upload, or how many need attention.\n  - **Without Cloud Sync**, the line offers a 30-day free trial at https://cmem.ai/try-sync. A stopped plan links to https://cmem.ai/restart-sync.\n  - The line costs your session no wait: claude-mem asks cmem.ai for your plan at most every 15 minutes, in the background, and never asks any other server.\n\n## Search\n\n- **You can now rank relevance search by meaning alone** (#7542 by @LuckVd, reported by @Sceletor in #7538). Turn off Settings → Search → Hybrid fusion (`CLAUDE_MEM_SEARCH_HYBRID_FUSION=false`) when questions worded differently from your memories put the right one below its first place. Fusion with keyword matches stays on by default.\n\n## Auto-update\n\n- **Auto-update works when claude-mem's worker cannot find `npx`** (#7544 by @thedotmack). A worker started by an app or a service can miss Node.js on its PATH. On macOS and Linux the updater now looks where Node.js usually lives (nvm, Volta, fnm, mise, `~/.local/bin`, Homebrew and `/usr/local/bin`). Windows is unchanged.\n\nThanks to everyone who contributed: @LuckVd and @Sceletor.",
+  "mentions_count": 3
 }
