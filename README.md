@@ -14,15 +14,15 @@ x install claude-mem
 
 ## Code insight
 
-Total: **791,879** lines of code across **4260** files in the top 5 languages.
+Total: **809,604** lines of code across **4315** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 594,851 | 76,901 | 59,215 | 3479 |
-| JavaScript | 80,530 | 4,618 | 2,228 | 229 |
-| Json | 43,163 | 0 | 140 | 161 |
-| Python | 29,370 | 863 | 4,543 | 194 |
-| Tsx | 28,523 | 3,545 | 2,242 | 197 |
+| TypeScript | 607,019 | 77,805 | 60,043 | 3515 |
+| JavaScript | 81,009 | 4,655 | 2,199 | 230 |
+| Json | 43,322 | 0 | 140 | 165 |
+| Python | 33,404 | 943 | 4,933 | 207 |
+| Tsx | 29,200 | 3,553 | 2,282 | 198 |
 
 ## Source
 
@@ -32,34 +32,34 @@ Total: **791,879** lines of code across **4260** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v17.18.1` (2026-12-21)
-- **Last commit**: 2026-12-22
+- **Latest**: `v17.19.0` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 123,776 · **Forks**: 10,910 · **Open issues**: 2,715 · **Contributors**: 482
+- **Stars**: 123,888 · **Forks**: 10,920 · **Open issues**: 2,717 · **Contributors**: 486
 
 ## Totals (cumulative)
 
-- **Releases**: 468 · **Merged PRs**: 3372 · **Open PRs**: 64 · **Closed issues**: 2671 · **Open issues**: 44 · **Commits**: 5994
+- **Releases**: 469 · **Merged PRs**: 3390 · **Open PRs**: 64 · **Closed issues**: 2673 · **Open issues**: 44 · **Commits**: 6051
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 54 | 930 | 47 | 186 | 10 | 952 |
-| last60d | 2026-10-23 | 96 | 1884 | 52 | 413 | 30 | 2220 |
-| 90d | 2026-09-23 | 100 | 2476 | 56 | 562 | 31 | 3161 |
-| last180d | 2026-06-25 | 100 | 2909 | 60 | 997 | 43 | 3680 |
-| 360d | 2025-12-27 | 100 | 3243 | 64 | 2446 | 44 | 4730 |
-| last720d | 2025-01-01 | 100 | 3342 | 64 | 2671 | 44 | 5994 |
+| 30d | 2026-11-23 | 54 | 926 | 47 | 179 | 10 | 1002 |
+| last60d | 2026-10-24 | 96 | 1888 | 52 | 412 | 30 | 2270 |
+| 90d | 2026-09-24 | 100 | 2491 | 56 | 563 | 31 | 3211 |
+| last180d | 2026-06-26 | 100 | 2923 | 60 | 996 | 43 | 3730 |
+| 360d | 2025-12-28 | 100 | 3259 | 64 | 2445 | 44 | 4780 |
+| last720d | 2025-01-02 | 100 | 3360 | 64 | 2673 | 44 | 6051 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Claude-Mem-Messages.zip](https://github.com/thedotmack/claude-mem/releases/download/v17.18.1/Claude-Mem-Messages.zip) | 81.1 MiB | `other` |
+| [Claude-Mem-Messages.zip](https://github.com/thedotmack/claude-mem/releases/download/v17.19.0/Claude-Mem-Messages.zip) | 81.1 MiB | `other` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for claude-mem lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:53:10Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:05:34Z._
