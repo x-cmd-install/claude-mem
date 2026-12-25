@@ -2,30 +2,30 @@ about:
   description: "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More"
   license: Apache-2.0
   homepage: https://claude-mem.ai
-  head: eb44398
+  head: d027f9e
   archived: false
-  latestVersion: "v17.20.1"
-  latestRelease: "v17.20.1"
+  latestVersion: "v17.20.5"
+  latestRelease: "v17.20.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-24T06:41:27Z
+  collectedAt: 2026-12-25T07:09:10Z
 timeline:
   created: 2025-08-31
-  lastCommit: 2026-12-24
-  lastVersion: 2026-12-23
-  lastRelease: 2026-12-23
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 123993
-  watcher: 378
-  fork: 10934
-  release: 471
-  contributor: 491
-  pullRequest: 4669
-  issue: 2725
+  star: 124078
+  watcher: 377
+  fork: 10960
+  release: 475
+  contributor: 502
+  pullRequest: 4855
+  issue: 2797
 language:
-  TypeScript: 38215926
-  JavaScript: 16466906
-  Python: 1908589
+  TypeScript: 38783372
+  JavaScript: 16652802
+  Python: 1973328
   HTML: 277552
   CSS: 121510
   Shell: 111197
@@ -41,90 +41,90 @@ language:
   Zig: 130
   Go: 100
   Scala: 77
-totalBytes: 57233372
+totalBytes: 58051453
 recent:
   last30d:
-    since: 2026-11-24
-    release: 54
-    mergedPR: 968
-    openPR: 58
-    closedIssue: 176
-    openIssue: 18
-    commit: 1063
+    since: 2026-11-25
+    release: 56
+    mergedPR: 1128
+    openPR: 56
+    closedIssue: 243
+    openIssue: 16
+    commit: 1258
   last60d:
-    since: 2026-10-25
-    release: 98
-    mergedPR: 1941
-    openPR: 63
-    closedIssue: 414
-    openIssue: 38
-    commit: 2331
+    since: 2026-10-26
+    release: 99
+    mergedPR: 2098
+    openPR: 61
+    closedIssue: 471
+    openIssue: 36
+    commit: 2526
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 100
-    mergedPR: 2544
-    openPR: 67
-    closedIssue: 563
-    openIssue: 39
-    commit: 3272
+    mergedPR: 2714
+    openPR: 65
+    closedIssue: 628
+    openIssue: 37
+    commit: 3467
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 100
-    mergedPR: 2983
-    openPR: 71
-    closedIssue: 994
-    openIssue: 51
-    commit: 3791
+    mergedPR: 3162
+    openPR: 69
+    closedIssue: 1063
+    openIssue: 49
+    commit: 3986
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 100
-    mergedPR: 3313
-    openPR: 75
-    closedIssue: 2438
-    openIssue: 52
-    commit: 4841
+    mergedPR: 3493
+    openPR: 73
+    closedIssue: 2507
+    openIssue: 50
+    commit: 5036
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 100
-    mergedPR: 3420
-    openPR: 75
-    closedIssue: 2673
-    openIssue: 52
-    commit: 6112
+    mergedPR: 3601
+    openPR: 73
+    closedIssue: 2747
+    openIssue: 50
+    commit: 6307
 total:
-  release: 471
-  mergedPR: 3450
-  openPR: 75
-  closedIssue: 2673
-  openIssue: 52
-  commit: 6112
+  release: 475
+  mergedPR: 3631
+  openPR: 73
+  closedIssue: 2747
+  openIssue: 50
+  commit: 6307
 ---
 path: /home/runner/.x-repo/github.com/thedotmack/claude-mem
-collectedAt: 2026-12-24T06:42:56Z
+collectedAt: 2026-12-25T07:11:30Z
 loc:
   TypeScript:
-    code: 610846
-    comments: 78065
-    blanks: 60383
-    files: 3524
+    code: 620877
+    comments: 78775
+    blanks: 61231
+    files: 3609
   JavaScript:
-    code: 81485
-    comments: 4617
-    blanks: 2192
-    files: 232
+    code: 82783
+    comments: 4839
+    blanks: 2264
+    files: 235
   Json:
-    code: 43345
+    code: 43358
     comments: 0
     blanks: 140
-    files: 167
+    files: 168
   Python:
-    code: 33817
-    comments: 966
-    blanks: 4986
-    files: 207
+    code: 34623
+    comments: 1043
+    blanks: 5078
+    files: 210
   Tsx:
-    code: 29715
-    comments: 3564
+    code: 29805
+    comments: 3563
     blanks: 2310
     files: 199
   Yaml:
@@ -244,8 +244,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 28794
-    blanks: 11427
+    comments: 28947
+    blanks: 11489
     files: 203
   Text:
     code: 0
@@ -253,11 +253,11 @@ loc:
     blanks: 133
     files: 33
 total:
-  code: 820268
-  comments: 118186
-  blanks: 84190
-  files: 4687
+  code: 832506
+  comments: 119347
+  blanks: 85264
+  files: 4779
 ---
 
 ---
-{"id":495395284,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPng1J84dhyHU","tag_name":"v17.20.1","target_commitish":"862d55d36a6231c0e78bf5361e5359b354ccdf19","name":"v17.20.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-23T23:51:50Z","updated_at":"2026-12-23T23:55:07Z","published_at":"2026-12-23T23:51:52Z","assets":[{"id":931206741,"node_id":"RA_kwDOPng1J843gRZV","name":"Claude-Mem-Messages.zip","label":"Claude-Mem Messages (862d55d36a6231c0e78bf5361e5359b354ccdf19)","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":85039732,"digest":"sha256:5286517899f139da6c9fc3ba70a99507121dd7967a536978f3bc6f3ff4856723","download_count":20,"created_at":"2026-12-23T23:55:03Z","updated_at":"2026-12-23T23:55:07Z"}],"body":"### Search Claude-Mem before looking elsewhere\n\n- **Start with past work, even for an ordinary lookup.** Claude-Mem now asks connected agents to check memory before searching code, files, apps, the web or another memory system. Agents review the index, check the timeline around relevant hits and read only selected records. They can continue if memory is unavailable or has no relevant hits, and should verify current facts against live sources. (#7805)\n- **Carry the rule across agents.** Shared MCP instructions, native integrations and the copy-paste setup prompts include the same search order. Existing settings for MCP memory guidance and user-edited Antigravity rules are preserved. This is guidance for the host agent. It does not block host tools."}
+{"id":496814652,"author":{"login":"thedotmack","id":683968,"node_id":"MDQ6VXNlcjY4Mzk2OA==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPng1J84dnMo8","tag_name":"v17.20.5","target_commitish":"main","name":"v17.20.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T01:47:10Z","updated_at":"2026-12-25T01:51:24Z","published_at":"2026-12-25T01:47:28Z","assets":[{"id":937882724,"node_id":"RA_kwDOPng1J8435vRk","name":"Claude-Mem-Messages.zip","label":"Claude-Mem Messages (f4e228512547f84636e7c2cd742d1b3e95f803e0)","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":85044403,"digest":"sha256:6538ce7f7daa728d364e077dcba9a7127531a6b99a8f685f81cebdb15da23452","download_count":13,"created_at":"2026-12-25T01:51:10Z","updated_at":"2026-12-25T01:51:24Z"}],"body":"### claude-mem no longer stops other programs\n\n- **Stopping, restarting or updating claude-mem could close an unrelated program.** After a reboot or a crash, claude-mem still had the process numbers of its old helpers on file. If your system had since given one of those numbers to another program, claude-mem stopped that program, on Windows together with everything it had started. It now checks when a process started, and leaves alone any that started after its own record was written. (#8077, reported by @doosexpressy-dev in #8075)\n\n### OMP saves your work again behind an HTTP proxy\n\n- The OMP hook reaches the worker on your own machine directly when a proxy is set. If the proxy could not reach your machine, no prompt, tool call or summary was saved and no memory was added. (#8076 by @socaseinpoint)\n\n### Hooks stay current on every host\n\n- Codex, T3 Code and the other hosts now replace an outdated hook launcher when a session starts, as Claude Code already did. `doctor` compares against the installed plugin, and `teambrain status` shows your local versions. (#8064 by @Screddyice)\n- `doctor` warns when a Codex or Antigravity plugin copy is older than your install, and names the command that refreshes it. (#8044 by @nanami7777777)\n\n### My Work, TeamBrain and the observer\n\n- My Work can write its card summaries with your signed-in Claude Code account. Choose **Claude Code** under **My Work summary provider**; it is off until you do. (#8042, #8052 by @mehmetcelik7)\n- New settings `CLAUDE_MEM_OBSERVER_EFFORT` and `CLAUDE_MEM_WORK_VIEW_CLAUDE_EFFORT` choose the effort Claude uses. Both are empty by default, which changes nothing. (#8053 by @mehmetcelik7)\n- TeamBrain sorts shared folders by recent use and shows how many notes each one has. (#7776 by @ajsai47)\n- Rules tied to files also match when text follows the path without a space, as in Japanese, Korean, Thai and Chinese. (#8049 by @LeviReisJs)\n\n### Code outlines and symbol search\n\nAll by @LeviReisJs:\n\n- **Descriptions:** comments above multi-line decorators, Rust attributes and C++ `template` lines are found, and so are block comments in Lua, Haskell, Ruby and Pascal, `--` comments and one-line blocks. A CSS `*` rule is no longer read as a comment. (#8058, #8065, #8066)\n- **Opening a symbol by name:** `Owner.method` works when the owner sits inside a namespace or module, and `Store::reset` style names work in more languages. A Python function with `@overload` signatures opens its implementation. Haskell operators are found with or without parentheses. (#8048, #8050, #8068, #8069)\n- **JavaScript and TypeScript:** functions in an object, functions without a body in `.d.ts` files, interface methods and re-exports are listed. Class headers keep the braces inside them. (#8054, #8061, #8067, #8070, #8073)\n- **C and C++:** template specializations, pointer and array typedefs, function-like macros and names in parentheses are listed. (#8047, #8051, #8055, #8060)\n- **Functions held in a variable or constant** are listed in Go, PHP, C++, Python, Kotlin, Scala, Ruby, Swift and Lua tables. (#8046, #8056, #8062)\n- **More languages:** Go interface methods, SQL materialized views, types and triggers, CSS media queries, Zig error sets, and Haskell type families and foreign imports. (#8045, #8057, #8059, #8073, #8074)\n\n### Skills\n\n- The memory scripts send the local API token, so they no longer get a 401. (#8005 by @KhadeerBasha1232)\n- `owner-goals` reads Codex sessions from `CODEX_HOME`. (#7999 by @KhadeerBasha1232)\n- The agent cost report takes the PR number and tag from the command, counts merges and publishes that start with a variable, and no longer flags addresses that only end in a denied name. (#8011, #8013, #8017 by @KhadeerBasha1232)\n","mentions_count":8}
