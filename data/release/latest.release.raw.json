@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/496814652",
-  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/496814652/assets",
-  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/496814652/assets{?name,label}",
-  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.20.5",
-  "id": 496814652,
+  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/497761388",
+  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/497761388/assets",
+  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/497761388/assets{?name,label}",
+  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.20.8",
+  "id": 497761388,
   "author": {
     "login": "thedotmack",
     "id": 683968,
@@ -25,23 +25,23 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPng1J84dnMo8",
-  "tag_name": "v17.20.5",
+  "node_id": "RE_kwDOPng1J84dqzxs",
+  "tag_name": "v17.20.8",
   "target_commitish": "main",
-  "name": "v17.20.5",
+  "name": "v17.20.8",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-25T01:47:10Z",
-  "updated_at": "2026-12-25T01:51:24Z",
-  "published_at": "2026-12-25T01:47:28Z",
+  "created_at": "2026-12-25T21:55:15Z",
+  "updated_at": "2026-12-25T21:58:09Z",
+  "published_at": "2026-12-25T21:55:22Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/937882724",
-      "id": 937882724,
-      "node_id": "RA_kwDOPng1J8435vRk",
+      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/942967663",
+      "id": 942967663,
+      "node_id": "RA_kwDOPng1J844NItv",
       "name": "Claude-Mem-Messages.zip",
-      "label": "Claude-Mem Messages (f4e228512547f84636e7c2cd742d1b3e95f803e0)",
+      "label": "Claude-Mem Messages (ad4dfd947fbbab6ee942bebb07f0a2fce8f17cb1)",
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -65,16 +65,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 85044403,
-      "digest": "sha256:6538ce7f7daa728d364e077dcba9a7127531a6b99a8f685f81cebdb15da23452",
-      "download_count": 13,
-      "created_at": "2026-12-25T01:51:10Z",
-      "updated_at": "2026-12-25T01:51:24Z",
-      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.20.5/Claude-Mem-Messages.zip"
+      "size": 85045316,
+      "digest": "sha256:0774c7b1d3d5469fd90c1cba1808a63613d530f150dfb00053f66d2009798ef6",
+      "download_count": 23,
+      "created_at": "2026-12-25T21:57:56Z",
+      "updated_at": "2026-12-25T21:58:09Z",
+      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v17.20.8/Claude-Mem-Messages.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.20.5",
-  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.20.5",
-  "body": "### claude-mem no longer stops other programs\n\n- **Stopping, restarting or updating claude-mem could close an unrelated program.** After a reboot or a crash, claude-mem still had the process numbers of its old helpers on file. If your system had since given one of those numbers to another program, claude-mem stopped that program, on Windows together with everything it had started. It now checks when a process started, and leaves alone any that started after its own record was written. (#8077, reported by @doosexpressy-dev in #8075)\n\n### OMP saves your work again behind an HTTP proxy\n\n- The OMP hook reaches the worker on your own machine directly when a proxy is set. If the proxy could not reach your machine, no prompt, tool call or summary was saved and no memory was added. (#8076 by @socaseinpoint)\n\n### Hooks stay current on every host\n\n- Codex, T3 Code and the other hosts now replace an outdated hook launcher when a session starts, as Claude Code already did. `doctor` compares against the installed plugin, and `teambrain status` shows your local versions. (#8064 by @Screddyice)\n- `doctor` warns when a Codex or Antigravity plugin copy is older than your install, and names the command that refreshes it. (#8044 by @nanami7777777)\n\n### My Work, TeamBrain and the observer\n\n- My Work can write its card summaries with your signed-in Claude Code account. Choose **Claude Code** under **My Work summary provider**; it is off until you do. (#8042, #8052 by @mehmetcelik7)\n- New settings `CLAUDE_MEM_OBSERVER_EFFORT` and `CLAUDE_MEM_WORK_VIEW_CLAUDE_EFFORT` choose the effort Claude uses. Both are empty by default, which changes nothing. (#8053 by @mehmetcelik7)\n- TeamBrain sorts shared folders by recent use and shows how many notes each one has. (#7776 by @ajsai47)\n- Rules tied to files also match when text follows the path without a space, as in Japanese, Korean, Thai and Chinese. (#8049 by @LeviReisJs)\n\n### Code outlines and symbol search\n\nAll by @LeviReisJs:\n\n- **Descriptions:** comments above multi-line decorators, Rust attributes and C++ `template` lines are found, and so are block comments in Lua, Haskell, Ruby and Pascal, `--` comments and one-line blocks. A CSS `*` rule is no longer read as a comment. (#8058, #8065, #8066)\n- **Opening a symbol by name:** `Owner.method` works when the owner sits inside a namespace or module, and `Store::reset` style names work in more languages. A Python function with `@overload` signatures opens its implementation. Haskell operators are found with or without parentheses. (#8048, #8050, #8068, #8069)\n- **JavaScript and TypeScript:** functions in an object, functions without a body in `.d.ts` files, interface methods and re-exports are listed. Class headers keep the braces inside them. (#8054, #8061, #8067, #8070, #8073)\n- **C and C++:** template specializations, pointer and array typedefs, function-like macros and names in parentheses are listed. (#8047, #8051, #8055, #8060)\n- **Functions held in a variable or constant** are listed in Go, PHP, C++, Python, Kotlin, Scala, Ruby, Swift and Lua tables. (#8046, #8056, #8062)\n- **More languages:** Go interface methods, SQL materialized views, types and triggers, CSS media queries, Zig error sets, and Haskell type families and foreign imports. (#8045, #8057, #8059, #8073, #8074)\n\n### Skills\n\n- The memory scripts send the local API token, so they no longer get a 401. (#8005 by @KhadeerBasha1232)\n- `owner-goals` reads Codex sessions from `CODEX_HOME`. (#7999 by @KhadeerBasha1232)\n- The agent cost report takes the PR number and tag from the command, counts merges and publishes that start with a variable, and no longer flags addresses that only end in a denied name. (#8011, #8013, #8017 by @KhadeerBasha1232)\n",
-  "mentions_count": 8
+  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v17.20.8",
+  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v17.20.8",
+  "body": "### A stuck worker is replaced right away\n\n- **claude-mem no longer goes quiet after it ends a stuck worker.** It ended the worker, then took the one it had just killed for a running worker and didn't start a new one. Nothing was saved until something else started a worker. The replacement now starts straight away. (#8131, reported and traced by @Mingbling1 in #8128)\n\n### Codex\n\n- After a restart, a Codex subagent's tool calls stay with the project it had moved to, instead of going back to the one it started in. (#8130 by @wufei-png)\n- Codex turns now record which model you were using even when Codex hands over the answer directly, and claude-mem reads far less of the transcript to find it. (#8127 by @wufei-png)\n\n### Right project, right filters\n\n- Tools from apps that work without a folder, such as ODS, are saved under the project named when the session started, not under `unknown`. Records saved earlier don't move. (#8126 by @wufei-png)\n- `observer gaps --session` now respects the project and start-time filters. (#8125 by @wufei-png)\n",
+  "mentions_count": 2
 }
