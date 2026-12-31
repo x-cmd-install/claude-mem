@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/503373707",
-  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/503373707/assets",
-  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/503373707/assets{?name,label}",
-  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v18.2.0",
-  "id": 503373707,
+  "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/504719669",
+  "assets_url": "https://api.github.com/repos/thedotmack/claude-mem/releases/504719669/assets",
+  "upload_url": "https://uploads.github.com/repos/thedotmack/claude-mem/releases/504719669/assets{?name,label}",
+  "html_url": "https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0",
+  "id": 504719669,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,23 +25,23 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPng1J84eAN-L",
-  "tag_name": "v18.2.0",
-  "target_commitish": "f0f0e091eab67d34d166ee9f51fd14cb76acb1d1",
-  "name": "v18.2.0",
+  "node_id": "RE_kwDOPng1J84eFWk1",
+  "tag_name": "v18.4.0",
+  "target_commitish": "0e37ded6600d764a3eaae95f8c61761eac4b56dd",
+  "name": "v18.4.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-30T03:28:06Z",
-  "updated_at": "2026-12-30T03:31:33Z",
-  "published_at": "2026-12-30T03:28:08Z",
+  "created_at": "2026-12-31T00:43:49Z",
+  "updated_at": "2026-12-31T00:47:53Z",
+  "published_at": "2026-12-31T00:43:52Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/969151373",
-      "id": 969151373,
-      "node_id": "RA_kwDOPng1J845xBON",
+      "url": "https://api.github.com/repos/thedotmack/claude-mem/releases/assets/975045715",
+      "id": 975045715,
+      "node_id": "RA_kwDOPng1J846HgRT",
       "name": "Claude-Mem-Messages.zip",
-      "label": "Claude-Mem Messages (f0f0e091eab67d34d166ee9f51fd14cb76acb1d1)",
+      "label": "Claude-Mem Messages (0e37ded6600d764a3eaae95f8c61761eac4b56dd)",
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -65,16 +65,15 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 85100468,
-      "digest": "sha256:5cfc89504c8c3207810cbe048d288e135cfec3ae7afd9544b84e0413c89441cc",
-      "download_count": 13,
-      "created_at": "2026-12-30T03:31:14Z",
-      "updated_at": "2026-12-30T03:31:33Z",
-      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v18.2.0/Claude-Mem-Messages.zip"
+      "size": 85102138,
+      "digest": "sha256:c6326a3f319432232d38e55b7a8bbabbdf73a8ea0c53de603208c77441297837",
+      "download_count": 18,
+      "created_at": "2026-12-31T00:47:38Z",
+      "updated_at": "2026-12-31T00:47:53Z",
+      "browser_download_url": "https://github.com/thedotmack/claude-mem/releases/download/v18.4.0/Claude-Mem-Messages.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v18.2.0",
-  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v18.2.0",
-  "body": "### More Macs finish updating\n\n- **Updates carry on when Claude Code refreshes another plugin.** Until now, a refresh in the middle of an update made Claude-Mem stop and stay on the old version.\n- **A Mac that goes to sleep during an update gets its full time when it wakes.** The time asleep no longer counts. (#8520)\n\nIf your Mac stayed on an older version, it gets another try with 18.2.0. You don't have to do anything.\n\n### Send a story's film to my-space.ai\n\n- When you share a story from `/me`, you can watch its film there and choose whether it goes along. The switch starts on for \"As it is\" and off for \"Cleaned\", because names inside a film can't be taken out. (#8519)\n- Longer films now stay under my-space.ai's 50 MB.\n- **Thank you, Mr omi.** The way these films tell a story is inspired by [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts), a free skill by Mr omi (MIT license).\n\n### Fewer missed notes on Windows\n\n- The hook now waits up to a second for the worker on Windows, so busy PCs skip far fewer notes. (#8511, thanks @nanami7777777, and @AlexanderKrum666 for measuring it in #8509)\n\n### Endless Mode in the wire gateway\n\n- After `/rewind`, the model sees the turn you kept, not the one you took back. (#8524, thanks @GGGODLIN)\n- `CLAUDE.md` rules stay in the conversation when a running turn is folded. (#8525, thanks @GGGODLIN)\n\n### Privacy\n\n- Private tags and secrets are removed from notes saved through the server's `observation_add` and its Postgres memories. (#8529, thanks @Ethan-Wang-dev)\n\n### Notes stay in the right project and branch\n\n- Codex: when a session moves to another project, its corrections, summaries and repeated notes stay with the project they belong to. (#8518, #8483, #8469, thanks @JennyMa11)\n- OpenClaw: tool records stay in the agent's own project, and two separate \"continue\" messages count as two. (#8496, #8472, thanks @JennyMa11)\n- OpenClaw: a blocked request no longer picks up the previous answer. (#8489, thanks @JennyMa11)\n- Hermes: remote sessions stay in the workspace they name. (#8487, thanks @JennyMa11)\n- Cursor, Grok Build and Windsurf rules, and folder `CLAUDE.md` files, leave out notes from branches you haven't merged. (#8493, thanks @JennyMa11; #8495, thanks @ningy904-debug)\n- A worktree made from a submodule keeps its own memory. (#8500, thanks @JennyMa11)\n- An MCP session goes back to its default folder when its project is removed. (#8522, thanks @Ethan-Wang-dev)\n\n### Search and code reading\n\n- Quoted file names with spaces stay together, and `%`, `_` and `\\` count when ranking titles that mix scripts. (#8512, thanks @WongTsunhei; #8501, thanks @liugedragon)\n- Short numeric dates are read as timestamps, and long result lists format their times faster. (#8477, #8508, thanks @liugedragon)\n- Whole words are found next to Chinese or Japanese text, and the best match stays on top when two notes cite the same event. (#8516, #8507, thanks @JennyMa11)\n- Swift, Kotlin and Scala functions that share a name are listed with their parameters. (#8523, thanks @GGGODLIN)\n- TypeScript declarations that share a name with an interface are no longer dropped, and generic Go methods are found by their plain name. (#8468, thanks @Ethan-Wang-dev; #8467, thanks @liugedragon)\n- Lookups keep working with ripgrep's column options. (#8490, thanks @liugedragon)\n\n### Viewer and My Work\n\n- On phones, the project picker opens on screen. (#8517, thanks @liugedragon)\n- The project picker keeps your highlighted project when the list refreshes, and sessions can be found by the name they show. (#8502, #8482, thanks @liugedragon)\n- Pasting `#6809` finds that record only, not `#68090`. (#8492, thanks @ramizwebti)\n- Jumping to a day shows its first record, and the date range closes when you click outside it. (#8474, #8515, thanks @liugedragon)\n- The settings leave prompt goes away when you undo your last edit, copy messages match what you copied, and the context preview counts only real notes. (#8491, #8510, #8494, thanks @liugedragon)\n- My Work keeps code in request titles as written, and \"Show 10 more\" moves to the first new request. (#8505, #8486, thanks @liugedragon)\n- Older records with dates saved in seconds show the right day. (#8531, #8532, #8530, thanks @shuhuNB515; #8503, thanks @WongTsunhei)\n\n### Other fixes\n\n- Skipped tools can be written as a list in settings. (#8471, thanks @rtmalikian)\n- OpenAI-compatible providers use all three fallback tries. (#8484, thanks @Ethan-Wang-dev)\n- Cloud sync keeps its pause and waiting time after a failed check. (#8479, thanks @Ethan-Wang-dev)\n- Top of mind learns missing how-to steps from live sessions, as intended. The setting is \"Learn missing how-to steps\". (#8478, thanks @Ethan-Wang-dev)\n- The search index recovers by itself after the database was busy, and helper processes that were stopped are no longer waited on. (#8533, #8528, thanks @Ethan-Wang-dev)\n- History import skips the copied opening in Codex forks. (#8476, thanks @Ethan-Wang-dev)\n- Recovery: deleting a Codex session no longer blocks recovering a Claude one, and OpenCode 2 tasks replay in order. (#8481, #8527, thanks @JennyMa11)\n- Codex gets the full handoff when there is room for it. (#8506, thanks @JennyMa11)\n- Open tasks that fit in the response are all shown. (#8485, thanks @liugedragon)\n- With title deduplication on, `if (loading)` and `if (!loading)` stay two notes. (#8499, thanks @liugedragon)\n- Folder `CLAUDE.md` files skip folders outside a sparse checkout and keep their days in order. (#8480, #8504, #8513, thanks @liugedragon)\n- Importing takes one export file at a time and says so, and Markdown exports keep every `--ids` group. (#8488, #8497, thanks @liugedragon)\n- Saved Bash previews show colored warnings. (#8498, thanks @liugedragon)\n- Goose: digests stay within their size limit, and the 2026 recap counts Goose sessions. (#8526, thanks @Afloat16; #8514, thanks @liugedragon)\n- The cost report rounds after adding up. (#8475, thanks @liugedragon)\n- `/owner-goals` tells agent-written prompts from yours when they hold Windows paths or tabs. (#8521, thanks @iskhakovzak)",
-  "mentions_count": 13
+  "tarball_url": "https://api.github.com/repos/thedotmack/claude-mem/tarball/v18.4.0",
+  "zipball_url": "https://api.github.com/repos/thedotmack/claude-mem/zipball/v18.4.0",
+  "body": "### Access requests in a group chat reach the right agent\n\n- **Someone asks for access in a chat you observe, and the agent of the person they asked hears about it.** \"Can you share the repo with Jordan?\" goes through TeamBrain with who asked, for whom, for what and in which chat. The rest of the chat isn't sent. (#8589)\n- If nobody is named, it goes to the one teammate who shares that project, or else to the person whose chat it is. Only that person can read it.\n- **It never gives anyone access.** The person asked decides, and their agent can mark the request as given or declined. [How it works](https://docs.claude-mem.ai/usage/teambrain)\n\n### Top of mind keeps the right things on top\n\n- **Pin a rule or a job, and it stays at the top until you take the pin off.** (#8587)\n- The steps under a job show the most used first.\n- Imported rules and jobs can carry the dates they came up before, so they start in a useful order."
 }
